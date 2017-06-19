@@ -9,4 +9,4 @@ We are the Master students of Buaa and aim to build a software like [3D builder]
 
 # 2017-6-19
 
-Create basic [Class Diagram](https://www.processon.com/view/link/5944cd7de4b0bdefc0584475?pw=704)
+Create basic [Class Diagram](https://www.processon.com/view/link/5944cd7de4b0bdefc0584475?pw=704).
